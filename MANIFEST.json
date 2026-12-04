@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr7d",
+ "files": {
+  "KSR7D_ANALYSIS_PLAN.json": "65bdfe2e3347061b92b4b1aae8743ce1793941b5ef95f162472be3b09279cd17",
+  "KSR7D_ORACLE_CEILING.json": "d3b4dfa7574298b964f95172577d54b5e6fe173227f446abcdc65411539d8a1c"
+ },
+ "count": 2
+}
